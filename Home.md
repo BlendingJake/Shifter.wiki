@@ -1,3 +1,13 @@
-Welcome to the Shifter wiki!
+Shifter is an add-on for Blender 3D meant to make resizing objects easier in certain circumstances when portions of the mesh just need shifted and not scaled. Some examples would be resizing doors, windows, and other cuboidal objects which just need the borders shifted. Shifter saves you from having to keep entering edit mode, and can instead just shift the groups from object mode.
 
-<iframe src="//giphy.com/embed/l0HlVeS1nhe6K1mzm" width="480" height="245" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="http://giphy.com/gifs/blender-python-3d-modeling-l0HlVeS1nhe6K1mzm">via GIPHY</a></p>
+### Quickstart:
+![](https://media.giphy.com/media/3o6ZsYrZWDlnKxVZy8/source.gif)
+
+### Cabinet Door:
+![](https://media.giphy.com/media/3o6ZsT5KMyjJcfS4yQ/source.gif)
+
+### Using Automatic Vertex Grouping:
+![](https://media.giphy.com/media/l0HlVeS1nhe6K1mzm/source.gif)
+
+### Example Usage:
+![](https://media.giphy.com/media/l0HlSxZz4wcWkbwMU/source.gif)
